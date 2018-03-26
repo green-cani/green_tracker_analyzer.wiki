@@ -29,9 +29,8 @@ Finally,
 cur.close()
 ```
 closes the cursor.
-For example, in order to _get the psql version_:
-```
-cur.execute('SELECT ...')
-db_version = cur.fetchone() # returns the version
-```
 
+## Operation on cursors
+```
+cur.rowcount # return number of rows in cursor
+```
