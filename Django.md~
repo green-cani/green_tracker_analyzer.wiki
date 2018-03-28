@@ -1,0 +1,10 @@
+# Django
+
+first of all refer to this [link](https://docs.djangoproject.com/en/2.0/)
+
+## For this repo
+
+This guide aims to guide through the correct installation process and
+setup of this repository. This is not a guide on how to use or
+configure Django. If you need more information, please, refer to the
+[official documentation](https://docs.djangoproject.com/en/2.0/)
